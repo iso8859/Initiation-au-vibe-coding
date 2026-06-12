@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"11524e7f850c1fef","x":-267,"y":-110,"width":400,"height":400,"type":"file","file":"Les outils du développeur.md"},
+		{"id":"7bbcf2b49168ef31","type":"file","file":"Sur quel matériel faire fonctionner un LLM.md","x":744,"y":-493,"width":400,"height":400},
+		{"id":"df845d8ccc4fe4d8","type":"file","file":"Accueil.md","x":-820,"y":-580,"width":400,"height":580},
+		{"id":"ccc60f4426e9b52e","type":"file","file":"Comment fonctionne un LLM.md","x":-260,"y":-560,"width":400,"height":400},
+		{"id":"1357e9e77360ed65","type":"file","file":"Les étapes pour avoir un LLM fonctionnel.md","x":238,"y":-545,"width":402,"height":400}
+	],
+	"edges":[]
+}
