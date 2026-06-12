@@ -1,5 +1,5 @@
 
-## 1. Tokenisation (entrée)
+## 1. Tokenisation (entrée) + vectorisation
 ## 2. Pré-entraînement (apprentissage)
 
 - Le modèle ingère des **trillions de mots** (livres, articles, code, sites web)

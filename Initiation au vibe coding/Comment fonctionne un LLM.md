@@ -1,4 +1,6 @@
 
+Large Langage Model
+
 Le LLM ne "comprend" pas vraiment, il prédit statistiquement quels tokens suivent le plus souvent, en capturant contexte, ton et nuances.
 
 Si je dis "Je vais me faire soigner chez ...."
@@ -31,3 +33,5 @@ Sans rentrer dans les détails, conversion des IDs en **vecteurs numériques** p
 
 [[Les étapes pour avoir un LLM fonctionnel]]
 [[Le prompting]]
+
+Ensuite, on a la vectorisation qui permet de transformer les tokens en valeurs numériques entre 0 et 1, les mettre dans des vecteurs, et l'idée après c'est que les vecteurs ont des liens entre eux, et on fait des recherches géographiques un peu comme des coordonnées sur une carte.

@@ -27,3 +27,10 @@ Il faut trop de puissance de calcul pour un contexte de codage.
 Donc on délègue le calcul aux entreprises qui possèdent du matériel Nvidia haut de gamme, avec beaucoup de mémoire, et qui exposent cette puissance via des API. 
 
 Certains développent leur propre puce pour ne pas être dépendants de Nvidia, comme par exemple Google ou Deepseek
+
+## Ne pas négliger le coût énergétique
+
+Les GPU consomment énormément d'énergie.
+Voir l'article détaillé suivant 
+# Quel matériel et pour quel prix en 2026 pour faire de l’IA en local
+https://tazmenworld.com/2026/06/11/quel-materiel-et-pour-quel-prix-en-2026-pour-faire-de-lia-en-local/

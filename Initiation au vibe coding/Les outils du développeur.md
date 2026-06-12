@@ -9,6 +9,7 @@ Par exemple tu peux avoir des outils spécialisés pour faire des pages web. D'a
 Des outils savent faire plusieurs choses.
 Ils sont mis à jour plusieurs fois par mois.
 Donc faire une liste ne serait valable que quelques jours.
+Ma source d'information c'est Linkedin
 
 Donc chaque outil va réagir différemment.
 
@@ -40,5 +41,15 @@ Pour exploiter DeepSeek il faut un outil de prompting et j'utilise Code Claude C
 Il faut définir deux variables d'environnment
 ANTHROPIC_AUTH_TOKEN = la clé fournie par DeepSeek
 ANTHROPIC_BASE_URL = https://api.deepseek.com/anthropic
+
+Depuis la ligne de commande ou depuis VSCode
+Je trouve que la version ligne de commande fonctionne mieux
+
+## 6. Outils complémentaires
+Spécifiquement pour faire du développement de design web j'ai pris une licence chez uipilot.ai
+Cet outil peut générer une page web ou un ensemble de pages web avec le même style. On peut faire un peu d'animation JavaScript. 
+Surtout, il génère du code HTML très propre. Et avec une autre IA, je rends les pages dynamiques. 
+Enfin, pour régler tous les petits soucis de mise en page, de couleurs, etc. J'utilise l'intelligence artificielle de l'outil de développement de Google Chrome. Très puissant car il fonctionne sur le rendu de la page. Et surtout, il peut me générer un prompt à passer à l'outil d'intelligence artificielle pour effectuer les corrections. 
+
 
 

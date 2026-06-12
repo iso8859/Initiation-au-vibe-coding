@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "63cb5bbf0d117db1",
+        "id": "4eaa3ff705e7b01b",
         "type": "tabs",
         "children": [
           {
-            "id": "7a7788967560068d",
+            "id": "6a0b00bde0f7beb4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Les outils du développeur.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Les outils du développeur"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vue graphique"
             }
           }
         ]
@@ -183,17 +179,17 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "7a7788967560068d",
+  "active": "6a0b00bde0f7beb4",
   "lastOpenFiles": [
-    "Les étapes pour avoir un LLM fonctionnel.md",
-    "Initiation au vide coding.canvas",
-    "Sans titre 1.canvas",
-    "Liste des models pour coder en Juin 2026.md",
-    "Sur quel matériel faire fonctionner un LLM.md",
     "Les outils du développeur.md",
-    "Le prompting.md",
     "Comment fonctionne un LLM.md",
+    "Initiation au vide coding.canvas",
+    "Le prompting.md",
+    "Liste des models pour coder en Juin 2026.md",
     "Accueil.md",
+    "Sur quel matériel faire fonctionner un LLM.md",
+    "Les étapes pour avoir un LLM fonctionnel.md",
+    "Sans titre 1.canvas",
     "Comment fonctionne un LLM",
     "Bienvenue.md"
   ]
